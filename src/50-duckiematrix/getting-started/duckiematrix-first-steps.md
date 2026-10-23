@@ -18,6 +18,14 @@
 
 The Duckiematrix automatically installs the first time it is run, so no explicit installation action is required.
 
+```{important}
+To use Duckiematrix, [install DTS 6.3.1 or later](setup-dts), run `dts update`, and select an `ente` profile. Duckiematrix is exclusive to Ente, including `ente-staging`. The [plan, grace-period, and computer-access rules](setup-dts-plans) apply.
+
+Start Duckiematrix through `dts matrix run` and __keep that DTS command and its terminal running__ while using it. This applies to both the desktop and browser versions. The Engine checks access separately, including when launched without a Renderer. If you start it with `dts matrix engine run`, keep that command running too. If the Workspace starts the Renderer on the host, keep the host-side DTS process running as well.
+
+DTS signs you in automatically using your configured Duckietown account. You do not need to log in again or enter your Duckietown token in Duckiematrix.
+```
+
 :::::{tab-set}
 
 ::::{tab-item} Ubuntu
@@ -129,6 +137,28 @@ However, two additional pieces of information are required:
     - Use a default map: [](introduction-duckiematrix-maps).
 
     - Create your own map: [](introduction-duckiematrix-custom-maps).
+
+## Offline use and renewing access
+
+Start Duckiematrix while connected to the internet on your registered computer. You can then restart it offline until your saved access expires, for at most 24 hours. Access may end sooner if your Duckietown token or qualifying plan expires, or the grace period ends. Keep DTS running during offline use too.
+
+Download the approved Engine image before going offline, then add `--no-pull` to your launch command. This uses a saved approved image instead of requesting an update; it does not authorize a custom image or remove the access check. Source code and custom Engine images require separate staff or superuser development permission.
+
+If Duckiematrix cannot start because of an access error, run `dts plan status` to check your account and computer registration. To renew access, connect to the internet and add `--renew-authorization` to your usual launch command. Your account must be eligible and the computer must be registered. For example:
+
+```shell
+dts matrix run --standalone --embedded --map sandbox --renew-authorization
+```
+
+For an Engine running separately, use:
+
+```shell
+dts matrix engine run --embedded --map sandbox --renew-authorization
+```
+
+```{warning}
+If access ends or its DTS command closes, the Engine shuts down, even without a Renderer. This is not an emergency stop for a physical robot attached to the map; follow the robot's normal emergency-stop and safe-shutdown procedures.
+```
 
 (duckiematrix-optional-flags)=
 ## Common optional `run` flags

@@ -32,6 +32,10 @@ The Keyboard Controller enables manual control of the Duckiebot.
 
 {{ dt_duckietown_viewer_launch_tabs.format("Keyboard Controller", "keyboard_control") }}
 
+```{warning}
+Closing the Duckietown Viewer or losing authorization does not disable an already-enabled `Autopilot`. To stop the Duckiebot, activate `Emergency Stop`; do not rely on closing the app or DTS as an emergency-stop control.
+```
+
 Note the keys in the table below.
 
 ```{list-table}
