@@ -352,7 +352,8 @@ parts:
                     sections:
                     -   file: 80-instructor-manual/sample-curricula/undergraduate-courses/umass-university-of-massachusetts-lowell
                 -   file: 80-instructor-manual/sample-curricula/highschool/index
-                -   file: 80-instructor-manual/sample-curricula/mooc/index            
+                -   file: 80-instructor-manual/sample-curricula/mooc/index
+            -   file: 80-instructor-manual/class-management/software-licenses.md                
     -   caption: Further Reading
         maxdepth: 1
         numbered: False
