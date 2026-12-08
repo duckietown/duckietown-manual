@@ -77,11 +77,17 @@ On __Plans__, scroll to __Seats and Codes__ and find __Institutional User__. __Y
 Use the row for the seat you want to manage. The share codes are hidden here.
 ```
 
+## Assign seats to additional instructors
+
+1. In __Plans → Seats and Codes__, find the __Instructor__ plan. Select __Copy__ beside an available seat and send that code to one colleague. Use a different Instructor code for each additional instructor.
+2. Ask each colleague to sign in to their own verified Hub account. If they also need an Institutional User seat, send them a separate code from the __Institutional User__ plan and have them redeem it first.
+3. Once their Institutional User license is active, each colleague can [redeem their Instructor code](redeem-class-seat). Return to the __Instructor__ plan under __Seats and Codes__ to confirm that the seat appears as __Claimed seat__.
+
 (redeem-class-seat)=
 ## Redeem a seat
 
 1. Sign in to your own Duckietown Hub account and verify your email on __Profile__.
-2. Open __Plans__ and scroll to __Redeem Code__. Paste the code your instructor sent you and select __Redeem__.
+2. Open __Plans__ and scroll to __Redeem Code__. Paste the share code you received and select __Redeem__.
 3. Check __Your Claimed Seat__ on the same page to confirm that you have the assigned license.
 
 ```{figure} ../../_images/instructor-manual/software-licenses/redeem-code.png
