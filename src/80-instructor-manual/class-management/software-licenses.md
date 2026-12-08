@@ -5,7 +5,7 @@
 
 ```{needget}
 
-- A [Duckietown account](https://docs.duckietown.com/ente/duckietown-manual/10-setup/01-accounts/duckietown-hub-account.html)
+- A [Duckietown account](setup-account-duckietown-hub)
 
 - Access to [Duckietown Hub plans](https://hub.duckietown.com/plans/?plan=institutional)
 
@@ -15,10 +15,7 @@
 
 - Managing student licenses
 
-```
 
-```{todo}
-replace html link with local setup-account-duckietown-hub label after unifying manuals. 
 ```
 
 (instructor-software-licenses)=
