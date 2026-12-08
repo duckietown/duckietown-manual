@@ -50,7 +50,7 @@ Request a verification link from your profile.
 | Instructor | Instructors who want the additional teaching resources and support. Each instructor on this plan also needs an active Institutional User license. |
 | Independent User | Individuals using Duckietown outside of companies, for personal and non-commercial purposes. |
 
-1. Open __Plans__, select __Institutional__, and choose __Every 6 months__ or __Yearly__. 
+1. Open __Plans__, select __Institutional__, and choose __Every 6 months__ or __Yearly__.
 2. Select __Subscribe__ under the plan you need. At checkout, use __Qty__ to set the number of seats and select __Update__. The first seat belongs to the purchasing account. For example, if you teach 20 students and get the Institutional User seats yourself, select __21__.
 3. Review the quantity and billing details, complete the required fields, and select __Subscribe__. Return to __Profile__ to check the plan icon next to your name.
 4. If you also want the Instructor plan, activate your Institutional User license first. In __Plans__, open __Institutional__, select __Inactive__ to see plans you can add, and subscribe to __Instructor__. Count only the people who need instructor access when choosing this quantity.
