@@ -7,7 +7,7 @@
 
 - A [Duckietown account](https://docs.duckietown.com/ente/duckietown-manual/10-setup/01-accounts/duckietown-hub-account.html)
 
-- [User licenses](https://hub.duckietown.com/plans/?plan=institutional)
+- Access to [Duckietown Hub plans](https://hub.duckietown.com/plans/?plan=institutional)
 
 - (optional) Instructor license
 
