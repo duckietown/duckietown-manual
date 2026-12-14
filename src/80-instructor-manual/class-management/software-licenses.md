@@ -86,7 +86,7 @@ Use the row for the seat you want to manage. The share codes are hidden here.
 (redeem-class-seat)=
 ## Redeem a seat
 
-1. Sign in to your own Duckietown Hub account and verify your email on __Profile__.
+1. Sign in to your own Duckietown Hub account and verify your email on __Profile__. If your account has __Independent User__ access, you cannot redeem an Institutional User or Instructor code until that access ends.
 2. Open __Plans__ and scroll to __Redeem Code__. Paste the share code you received and select __Redeem__.
 3. Check __Your Claimed Seat__ on the same page to confirm that you have the assigned license.
 
