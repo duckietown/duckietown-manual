@@ -114,7 +114,10 @@ Students can release their own seat when they leave the class.
 
 ## Change the number of seats
 
-As the subscription holder, open __Plans → Seats and Codes__. Under the relevant plan, change __Seats__ to the new total, select __Update__, and review the confirmation before selecting __Yes__. When you increase the total, the Hub adds share codes after payment succeeds. When you reduce it, check the updated list before distributing any remaining codes.
+As the subscription holder, open __Plans → Seats and Codes__. Under the relevant plan, set __Seats__ to the new total and select __Update__. Before selecting __Yes__, review the impact:
+
+- Increasing the total charges the prorated amount immediately. New share codes appear only after payment succeeds.
+- Decreasing the total removes unused codes first. If more seats must be removed, the Hub revokes claimed seats starting with the newest claim. Check whether the new total can accommodate everyone who still needs access before confirming.
 
 ## Cancel a subscription
 
