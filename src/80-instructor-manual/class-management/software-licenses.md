@@ -23,7 +23,7 @@
 
 Each person using Duckietown in a class needs an __Institutional User__ license, including the instructor. The optional __Instructor__ plan adds teaching resources and support. You can buy seats for the whole class from one account and give each student a code to redeem in their own account.
 
-If your institution has already purchased licenses by purchase order, sign in with your institutional email and open __Plans__ to find them. To purchase new seats with a purchase order, reach out to your contact at Duckietown, or [fill up this form](https://contact.duckietown.com/request-a-quote). 
+If your institution has already purchased licenses by purchase order, sign in with your institutional email and open __Plans__ to find them. To purchase new seats with a purchase order, reach out to your contact at Duckietown, or [fill up this form](https://contact.duckietown.com/request-a-quote).
 
 If your instructor gave you a code, go directly to [Redeem a seat](redeem-class-seat).
 
