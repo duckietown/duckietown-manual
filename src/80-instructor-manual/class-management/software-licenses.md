@@ -29,7 +29,7 @@ If your instructor gave you a code, go directly to [Redeem a seat](redeem-class-
 
 ## Verify your Hub account
 
-Licenses activate after having validated the email address associated with your Duckietown Hub account. 
+Licenses activate after having validated the email address associated with your Duckietown Hub account.
 
 1. Sign in to the [Duckietown Hub](https://hub.duckietown.com/signin/). If you have several accounts, use the one associated with the institutional email used for the purchase. Duckietown staff might have created an account for that address if you purchased licenses before registering, in which case you will have received a notification email from `admin@duckietown.com` with an activation link.
 2. Open [__Profile__](https://hub.duckietown.com/profile/). If your email is marked __not verified__, select __Send verification email__ and follow the link in the message.
